@@ -1,0 +1,23 @@
+.vpHelp{margin-block:16px;overflow-wrap:anywhere}
+.vpHelpBar,.vpQuestions,.vpHelp form,.vpEstimate label{display:flex;gap:10px;align-items:center}
+.vpHelpBar,.vpQuestions{flex-wrap:wrap}
+.vpHelp section{background:linear-gradient(145deg,#ecfaf5,#f5f8fa);border-radius:18px;margin-top:14px;padding:16px;border:1px solid #d6ebe5}
+.vpThread{max-height:350px;overflow:auto;scrollbar-width:thin}
+.vpThread article{padding:15px;background:white;border-radius:14px;font-size:14px}
+.vpThread article+article{margin-top:10px}
+.vpThread article strong{color:#006a60}
+.vpThread p{white-space:pre-line;line-height:1.65;margin-top:7px}
+.vpAdditional,.vpEstimate{border-top:1px solid #c5ded8;margin-top:14px;padding-top:14px}
+.vpAdditional .link{display:inline-flex;margin:5px 10px 0 0;font-size:13px}
+.vpQuestions{margin:12px 0;gap:6px}
+.vpQuestions button{background:white;border:1px solid #cde0db;color:#06695c;padding:7px 11px;border-radius:22px;font-size:13px}
+.vpQuestions button:hover{background:#def5ef}
+.vpHelp form input{min-width:0;flex:1}
+.vpHelp small{display:block;line-height:1.5;margin:9px 0}
+.vpHelp summary{cursor:pointer;color:#095e56;font-weight:700}
+.vpEstimate summary{display:flex;align-items:center;justify-content:space-between}
+.vpEstimate label{padding:8px 0;font-size:14px}
+.vpEstimate input{width:17px;height:17px;accent-color:#007666}
+.vpEstimate b{margin-left:auto}
+.vpEstimate strong{display:block;background:#08675f;color:white;padding:10px 14px;border-radius:12px;margin-top:6px}
+@media(max-width:500px){.vpHelp section{padding:10px}.vpHelpBar button{flex:1 1 100%}.vpThread article{padding:10px}}

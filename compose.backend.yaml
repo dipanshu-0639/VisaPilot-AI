@@ -1,0 +1,37 @@
+name: visapilot13b
+services:
+  api:
+    build:
+      context: .
+      dockerfile: deploy13b/Dockerfile
+    init: true
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      VISAPILOT_OCR_THREADS: "2"
+    volumes:
+      - ./deploy13b/passport_ocr_lite.py:/app/backend/services/passport_ocr.py:ro
+      - type: bind
+        source: ./.env
+        target: /app/.env
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./data
+        target: /app/data
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./examples/phase4
+        target: /app/examples/phase4
+        read_only: true
+        bind: {create_host_path: false}
+      - models:/home/pilot
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request as u; r=json.load(u.urlopen('http://127.0.0.1:8000/api/v1/database/health',timeout=7)); exit(0 if r.get('database')=='connected' and r.get('status')=='ok' else 1)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+volumes:
+  models:

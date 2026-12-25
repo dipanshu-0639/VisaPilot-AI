@@ -1,0 +1,405 @@
+{
+ "UAE": [
+  [
+   "Al Fahidi",
+   25.2645,
+   55.2995
+  ],
+  [
+   "Dubai Creek",
+   25.25583,
+   55.31667
+  ],
+  [
+   "Dubai Frame",
+   25.23548,
+   55.30034
+  ],
+  [
+   "Zabeel Park",
+   25.235306,
+   55.297694
+  ],
+  [
+   "Dubai Garden Glow",
+   25.229,
+   55.299
+  ],
+  [
+   "Dubai Museum",
+   25.26306,
+   55.29722
+  ],
+  [
+   "Deira Spice Souk",
+   25.2675,
+   55.297
+  ],
+  [
+   "Gold Souk",
+   25.27167,
+   55.29861
+  ],
+  [
+   "Al Seef",
+   25.265094538009727,
+   55.30362401211394
+  ],
+  [
+   "Jumeirah Mosque",
+   25.234,
+   55.2655
+  ],
+  [
+   "Kite Beach",
+   25.166,
+   55.208
+  ],
+  [
+   "City Walk",
+   25.20753,
+   55.2625
+  ],
+  [
+   "Dubai Mall",
+   25.198,
+   55.279
+  ],
+  [
+   "Dubai Aquarium",
+   25.198,
+   55.2796
+  ],
+  [
+   "Burj Khalifa",
+   25.1972,
+   55.2742
+  ],
+  [
+   "Miracle Garden",
+   25.06,
+   55.245
+  ],
+  [
+   "Butterfly Garden",
+   25.06176,
+   55.24654
+  ],
+  [
+   "Global Village",
+   25.071686,
+   55.308442
+  ],
+  [
+   "Hatta Heritage Village",
+   24.995,
+   56.111
+  ],
+  [
+   "Hatta Dam",
+   24.982,
+   56.114
+  ],
+  [
+   "Museum of the Future",
+   25.21912,
+   55.2821
+  ],
+  [
+   "DIFC",
+   25.21417,
+   55.28139
+  ],
+  [
+   "Palm Jumeirah Boardwalk",
+   25.134,
+   55.115
+  ],
+  [
+   "The View at The Palm",
+   25.113,
+   55.14
+  ],
+  [
+   "Atlantis The Palm",
+   25.13,
+   55.117
+  ],
+  [
+   "Dubai Marina Walk",
+   25.085,
+   55.148
+  ],
+  [
+   "Ain Dubai",
+   25.08,
+   55.122
+  ],
+  [
+   "JBR",
+   25.0772222,
+   55.1348694
+  ],
+  [
+   "Ras Al Khor Wildlife Sanctuary",
+   25.183,
+   55.314
+  ],
+  [
+   "Etihad Museum",
+   25.242,
+   55.269
+  ],
+  [
+   "Al Karama",
+   25.245,
+   55.303
+  ],
+  [
+   "Creek Park",
+   25.234,
+   55.325
+  ]
+ ],
+ "Japan": [
+  [
+   "Senso-ji",
+   35.71472,
+   139.79675
+  ],
+  [
+   "Tokyo National Museum",
+   35.719,
+   139.776
+  ],
+  [
+   "Meiji Shrine",
+   35.676,
+   139.699
+  ],
+  [
+   "Tsukiji Outer Market",
+   35.665,
+   139.771
+  ],
+  [
+   "Ameyoko",
+   35.709,
+   139.774
+  ],
+  [
+   "Ginza",
+   35.671217,
+   139.765007
+  ],
+  [
+   "Shinjuku Gyoen",
+   35.685,
+   139.71
+  ],
+  [
+   "Ueno Park",
+   35.71222,
+   139.77111
+  ],
+  [
+   "Sumida riverside",
+   35.712,
+   139.802
+  ],
+  [
+   "Shibuya Crossing",
+   35.659,
+   139.701
+  ],
+  [
+   "Tokyo Skytree",
+   35.71,
+   139.811
+  ],
+  [
+   "Tokyo Tower",
+   35.65861,
+   139.74556
+  ],
+  [
+   "Akihabara",
+   35.69833,
+   139.77306
+  ],
+  [
+   "Fushimi Inari",
+   34.967,
+   135.773
+  ],
+  [
+   "Kiyomizu-dera",
+   34.995,
+   135.785
+  ],
+  [
+   "Osaka Castle",
+   34.687,
+   135.526
+  ]
+ ],
+ "Singapore": [
+  [
+   "National Gallery Singapore",
+   1.29,
+   103.851
+  ],
+  [
+   "Kampong Glam",
+   1.3017417,
+   103.8621611
+  ],
+  [
+   "Chinatown",
+   1.283,
+   103.844
+  ],
+  [
+   "Maxwell Food Centre",
+   1.28,
+   103.844
+  ],
+  [
+   "Tekka Centre",
+   1.306,
+   103.851
+  ],
+  [
+   "Katong",
+   1.304,
+   103.904
+  ],
+  [
+   "Botanic Gardens",
+   1.3151,
+   103.8162
+  ],
+  [
+   "Gardens by the Bay",
+   1.28472,
+   103.865
+  ],
+  [
+   "Southern Ridges",
+   1.279,
+   103.8073
+  ],
+  [
+   "Marina Bay Sands",
+   1.2825,
+   103.86
+  ],
+  [
+   "Merlion Park",
+   1.286833,
+   103.854528
+  ],
+  [
+   "Sentosa",
+   1.248,
+   103.83
+  ],
+  [
+   "Universal Studios Singapore",
+   1.254,
+   103.823
+  ],
+  [
+   "Singapore Zoo",
+   1.404,
+   103.794
+  ],
+  [
+   "Little India",
+   1.3065,
+   103.8518
+  ],
+  [
+   "Jewel Changi",
+   1.3644,
+   103.9915
+  ]
+ ],
+ "Thailand": [
+  [
+   "Wat Pho",
+   13.74639,
+   100.49361
+  ],
+  [
+   "Bangkok National Museum",
+   13.7575,
+   100.49222
+  ],
+  [
+   "Jim Thompson House",
+   13.749,
+   100.528
+  ],
+  [
+   "Yaowarat",
+   13.741136,
+   100.508305
+  ],
+  [
+   "Or Tor Kor Market",
+   13.797,
+   100.547
+  ],
+  [
+   "Bang Rak",
+   13.73056,
+   100.52361
+  ],
+  [
+   "Lumphini Park",
+   13.731,
+   100.541
+  ],
+  [
+   "Benjakitti Park",
+   13.729,
+   100.559
+  ],
+  [
+   "Chao Phraya riverside",
+   13.724,
+   100.514
+  ],
+  [
+   "Wat Arun",
+   13.74361,
+   100.48889
+  ],
+  [
+   "Grand Palace",
+   13.7501,
+   100.492
+  ],
+  [
+   "Chatuchak",
+   13.8,
+   100.55
+  ],
+  [
+   "Khao San Road",
+   13.759,
+   100.497
+  ],
+  [
+   "ICONSIAM",
+   13.727,
+   100.51
+  ],
+  [
+   "Asiatique",
+   13.706,
+   100.5047
+  ]
+ ]
+}

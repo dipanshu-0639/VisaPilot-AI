@@ -1,0 +1,12 @@
+**
+!package.json
+!package-lock.json
+!index.html
+!tsconfig.json
+!vite.config.ts
+!preview.visapilot.mjs
+!src/
+!src/**
+**/.env*
+**/*.pem
+**/*.key

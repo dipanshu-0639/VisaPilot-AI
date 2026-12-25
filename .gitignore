@@ -1,0 +1,118 @@
+# Virtual environments
+venv/
+venv312/
+.venv-rag/
+.venv-photo/
+.venv-api/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment secrets
+.env
+
+# Private documents
+data/raw/
+data/processed/
+uploads/
+generated_forms/
+readiness.json
+
+# Temporary files
+*.log
+visapilot_cleanup*.py
+# VS Code local configuration
+.vscode/
+
+# Environment files
+.env.*
+!.env.example
+
+# Temporary migration scripts
+organize_visapilot*.py
+repair_finance*.py
+
+# Generated vector databases
+data/vector_store/
+*.faiss
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+# Virtual environments
+venv/
+venv312/
+.venv-api/
+.venv-rag/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+
+# Private documents
+data/raw/
+data/processed/
+uploads/
+generated_forms/
+readiness.json
+
+# Temporary files
+*.log
+visapilot_cleanup*.py
+# VisaPilot Phase 12A - generated files and private local data
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+/venv/
+/venv312/
+/.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.vite/
+frontend/dist/
+coverage/
+*.log
+/uploads/
+/generated_forms/
+/private/
+/*.pdf
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+/*.zip
+/*.csv
+/*.sql
+/*.dump
+*.sqlite*
+/VisaPilot_Phase12A*.py
+
+/build-log.txt
+/compose.backend.before-lite.yaml
+/deploy13b/passport_ocr_lite.py
+/deploy13b/ocr.generated.txt
+

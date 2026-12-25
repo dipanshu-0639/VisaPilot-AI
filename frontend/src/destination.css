@@ -1,0 +1,41 @@
+.voPage{padding-bottom:65px;--line:#dce8e6;--sub:#47616b}
+.voPage h2,.voBack,.voCover span,.voLinks a,.voProgress,.voDays,.voStart{display:flex;align-items:center;gap:9px}
+.voPage h2{font-size:24px;margin:5px 0 14px}
+.voPage h3{font-size:17px;font-weight:800;margin:21px 0 4px}
+.voBack,.voLinks a,.voPage small,.voLater,.voDays,.voProgress{color:var(--green);font-weight:800}
+.voBack{padding:22px 0}
+.voCover{padding:clamp(25px,4vw,62px);background-position:center;background-size:cover;border-radius:28px;color:white}
+.voCover h1{font-size:clamp(40px,6vw,80px);letter-spacing:-.055em;margin:12px 0}
+.voCover span{font-size:14px;font-weight:750}
+.voColumns{display:grid;grid-template-columns:minmax(0,1fr) minmax(365px,36%);gap:24px;margin-top:24px}
+.voColumns section,.voColumns form{padding:clamp(20px,2vw,32px);background:white;border:1px solid var(--line);border-radius:22px;margin-bottom:20px;box-shadow:0 5px 20px #0e423905}
+.voColumns form{position:sticky;top:14px}
+.voPage small{letter-spacing:.11em;font-size:12px}
+.voColumns p{color:var(--sub);line-height:1.65;font-size:15px}
+.voColumns .voFine{font-size:13px;margin-top:15px}
+.voLinks,.voProfiles{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 12px}
+.voLinks a{font-size:14px;gap:3px}
+.voLinks a:hover,.voLater:hover,.voBack:hover{text-decoration:underline}
+.voProfiles button{padding:9px 14px;border-radius:30px;border:1px solid var(--line);font-size:14px}
+.voProfiles button[aria-pressed=true]{color:#00675a;background:#e3f6ef;border-color:#66aea4}
+.voProgress{margin:22px 0 10px;font-size:14px}
+.voProgress progress{flex:1;min-width:0;height:10px;accent-color:#008778}
+.voPage label.voCheck{display:flex;align-items:flex-start;gap:13px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer;font-weight:600;font-size:15px}
+.voPage .voCheck input{width:18px;height:18px;flex:none;margin-top:3px;accent-color:#007368;padding:0}
+.voPage details{border-top:1px solid var(--line);padding:15px 0}
+.voPage summary{font-weight:750;cursor:pointer}
+.voPage details p{margin-top:8px}
+.voPage dl{padding:16px 18px;background:#f0f8f6;border-radius:15px;margin:20px 0}
+.voPage dt{font-size:13px;color:var(--sub)}
+.voPage dd{font-weight:800;margin-top:3px}
+.voPage dd+dt{margin-top:15px}
+.voDates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.voDates input{min-width:0;padding:10px 6px;font-size:14px;background:white;color:#152f39}
+.voColumns .voDays,.voColumns p[role=alert]{font-size:14px;margin-top:14px}
+.voColumns p[role=alert]{color:#9b4218}
+.voStart{background:var(--green);color:white;padding:15px;justify-content:center;border-radius:13px;width:100%;margin-top:22px}
+.voStart:hover{background:#00544d}
+.voLater{display:block;margin:15px auto;font-size:14px}
+@media(max-width:900px){.voColumns{grid-template-columns:1fr;gap:0}.voColumns aside{grid-row:1}.voColumns form{position:static}}
+@media(max-width:450px){.voDates{grid-template-columns:1fr}.voCover{border-radius:18px}.voPage h2{font-size:21px}}
+@media(max-height:680px){.voColumns form{position:static}}

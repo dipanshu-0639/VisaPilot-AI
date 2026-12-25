@@ -1,0 +1,240 @@
+.lTabs,
+.lActions,
+.lPair,
+.lItem,
+.lBreak,
+.lBars,
+.lStats {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.lTabs {
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--jl);
+}
+.lTabs button {
+  padding: 12px;
+  font-weight: 700;
+}
+.lTabs button[aria-pressed="true"] {
+  color: var(--jt);
+  border-bottom: 3px solid;
+}
+.lex .lSummary {
+  background: linear-gradient(112deg, #0b3042, #00665e);
+  color: white;
+}
+.lSummary .lStats div {
+  flex: 1;
+  min-width: 0;
+}
+.lStats svg,
+.lItem svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+.lStats strong {
+  display: block;
+  font-size: clamp(20px, 2.5vw, 32px);
+  letter-spacing: -0.04em;
+}
+.lSummary progress {
+  width: 100%;
+  height: 11px;
+  margin: 20px 0 8px;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff40;
+  accent-color: #80edd3;
+}
+.lSummary progress::-webkit-progress-bar {
+  background: #ffffff25;
+}
+.lSummary progress::-webkit-progress-value {
+  background: #83e6ca;
+}
+.lex .lSummary [role="status"] {
+  background: transparent;
+  color: white;
+  padding: 0;
+  font-weight: bold;
+}
+.lGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(310px, 1fr);
+  gap: 20px;
+}
+.lGrid > * {
+  min-width: 0;
+}
+.lBreak {
+  margin: 20px 0;
+  gap: 26px;
+}
+.lRing {
+  width: 35%;
+  max-width: 168px;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  display: grid;
+  place-items: center;
+}
+.lRing div {
+  background: var(--jb);
+  width: 77%;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  border-radius: 100%;
+}
+.lRing b {
+  font-size: 26px;
+}
+.lBreak > div + div {
+  flex: 1;
+}
+.lBreak button {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  width: 100%;
+  padding: 7px;
+  border-radius: 8px;
+}
+.lBreak i {
+  width: 11px;
+  height: 11px;
+  border-radius: 4px;
+}
+.lBreak button b {
+  margin-left: auto;
+}
+.lBreak button:hover,
+.lBars button:hover,
+.lex button[aria-pressed="true"] {
+  background: var(--jm);
+  color: var(--jt);
+}
+.lBars {
+  overflow: auto;
+  align-items: end;
+  gap: 5px;
+  margin-top: 10px;
+}
+.lBars button {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  min-width: 78px;
+  flex-shrink: 0;
+  padding: 6px;
+  gap: 6px;
+  font-size: 12px;
+}
+.lBars i {
+  border-radius: 6px 6px 0 0;
+  background: var(--jt);
+  width: 28px;
+}
+.lItem {
+  border-bottom: 1px solid var(--jl);
+  padding: 15px 0;
+}
+.lItem div:first-child {
+  flex: 1;
+}
+.lItem div + div {
+  text-align: right;
+}
+.lItem small {
+  margin: 0;
+  font-size: 12px;
+}
+.lItem button {
+  color: var(--jt);
+  padding: 5px;
+}
+.lActions {
+  margin-top: 18px;
+}
+.lPair label {
+  flex: 1;
+  min-width: 0;
+}
+.lex fieldset {
+  min-width: 0;
+}
+.lex form button {
+  margin-top: 16px;
+}
+.lex p {
+  white-space: pre-line;
+  margin-top: 12px;
+}
+.lNotice {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #143441;
+  color: white;
+  padding: 14px 22px;
+  z-index: 50;
+  border-radius: 12px;
+}
+.lNotice button {
+  margin-left: 15px;
+  text-decoration: underline;
+}
+@media (max-width: 850px) {
+  .lGrid {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0;
+  }
+  .lStats {
+    flex-wrap: wrap;
+  }
+  .lSummary .lStats div {
+    min-width: 140px;
+  }
+}
+@media (max-width: 550px) {
+  .lBreak {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .lRing {
+    width: 140px;
+  }
+  .lBreak > div + div {
+    width: 100%;
+  }
+  .lItem {
+    gap: 4px;
+    font-size: 13px;
+  }
+  .lStats {
+    font-size: 14px;
+  }
+  .lNotice {
+    width: 92%;
+  }
+}
+.lSummary[data-level="near"] progress::-webkit-progress-value {
+  background: #ffce7c;
+}
+.lSummary[data-level="limit"] progress::-webkit-progress-value {
+  background: #ff9986;
+}
+.lex .lSummary[data-level="limit"] [role="status"] {
+  color: #ffdfd6;
+}
+.lex .lSummary[data-level="near"] [role="status"] {
+  color: #ffedbe;
+}

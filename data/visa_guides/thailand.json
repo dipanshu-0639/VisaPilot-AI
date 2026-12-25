@@ -1,0 +1,96 @@
+{
+  "country": "thailand",
+  "checked": "2026-12-19",
+  "scope": "Tourism from India, ordinary Indian passports",
+  "notes": [
+    {
+      "topic": "route",
+      "body": "The New Delhi embassy lists a 30-day tourism exemption for ordinary Indian passports effective 15 September 2026 until further notice. Confirm it remains active before travel.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/page/visa"
+      ]
+    },
+    {
+      "topic": "application",
+      "body": "Check exemption eligibility first. When a visa is needed, the embassy directs applicants in India to the Thai e-Visa system at www.thaievisa.go.th.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/page/visa"
+      ]
+    },
+    {
+      "topic": "documents",
+      "body": "For a qualifying exempt visit, prepare an ordinary passport, confirmed onward travel within the allowance, financial evidence and the Thailand Digital Arrival Card. Check India-specific updates.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/page/visa",
+        "https://wellington.thaiembassy.org/th/publicservice/19038-visa-exemption",
+        "https://london.thaiembassy.org/en/page/thailand-digital-arrival-card-tdac"
+      ]
+    },
+    {
+      "topic": "finance",
+      "body": "Conflicting cash guidance: Wellington lists THB 10,000 per person or 20,000 per family. Washington lists THB 20,000 or 40,000 respectively. Confirm the applicable amount with the Thai mission serving India before relying on either.",
+      "sources": [
+        "https://wellington.thaiembassy.org/th/publicservice/19038-visa-exemption",
+        "https://washingtondc.thaiembassy.org/en/page/visaexempt-voajul2024?form=MG0AV3"
+      ]
+    },
+    {
+      "topic": "student",
+      "body": "The exemption is for tourism. Being a student visiting on holiday does not authorise study in Thailand. Confirm the appropriate category if attending a course.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/page/visa"
+      ]
+    },
+    {
+      "topic": "fees",
+      "body": "The 30-day exemption is distinct from an application. For a separate tourist visa, New Delhi lists INR 3,000 single entry and INR 13,500 multiple entry. The TDAC is free.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/page/visa",
+        "https://london.thaiembassy.org/en/page/thailand-digital-arrival-card-tdac"
+      ]
+    },
+    {
+      "topic": "processing",
+      "body": "For an e-Visa application, the India rollout notice estimates around 14 working days after a fee receipt is issued. Recheck current timings. This estimate does not apply to exempt entry.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/content/announcement-on-the-implementation-of-the-electron?menu=614493e28d99e8319f20bc93&page=638454c5cb46fc6d5b5fc0a2",
+        "https://newdelhi.thaiembassy.org/en/page/visa"
+      ]
+    },
+    {
+      "topic": "photo",
+      "body": "For an e-Visa, general Thai mission guidance calls for an unaltered photo taken within six months against plain white. Check the India portal for exact upload specifications.",
+      "sources": [
+        "https://telaviv.thaiembassy.org/en/page/visa-photo-requirement?menu=6aece783cea01446f20c9ad4"
+      ]
+    },
+    {
+      "topic": "passport",
+      "body": "Wellington's exemption guidance calls for at least six months of validity at first entry. Confirm the rule with the mission in India.",
+      "sources": [
+        "https://wellington.thaiembassy.org/th/publicservice/19038-visa-exemption"
+      ]
+    },
+    {
+      "topic": "stay",
+      "body": "The tourism exemption allows up to 30 days. The separate TR visa table lists 60 days per visit. Check the route before planning a longer trip.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/page/visa"
+      ]
+    },
+    {
+      "topic": "arrival",
+      "body": "Submit the Thailand Digital Arrival Card through the official immigration portal within three days before arrival. The service is free.",
+      "sources": [
+        "https://london.thaiembassy.org/en/page/thailand-digital-arrival-card-tdac"
+      ]
+    },
+    {
+      "topic": "insurance",
+      "body": "The exemption notice does not settle insurance coverage. Check the current requirements for your specific route.",
+      "sources": [
+        "https://newdelhi.thaiembassy.org/en/page/visa"
+      ]
+    }
+  ]
+}

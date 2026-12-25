@@ -1,0 +1,30 @@
+{
+  "aliases": [
+    "TH",
+    "THA",
+    "Thailand"
+  ],
+  "nationality": "IND",
+  "purpose": "tourism",
+  "passport_type": "ordinary",
+  "checked": "2026-12-18",
+  "route": "Tourist visa exemption",
+  "months_from_entry": null,
+  "stay_options_days": [
+    30
+  ],
+  "checklist": [
+    "passport",
+    "tdac",
+    "funds"
+  ],
+  "review": [
+    "Confirm passport validity buffer and return travel evidence with the mission. Check exemption updates before departure.",
+    "Prepare the Thailand Digital Arrival Card before arrival and check cash requirements."
+  ],
+  "sources": [
+    "https://newdelhi.thaiembassy.org/en/page/visa",
+    "https://helsinki.thaiembassy.org/en/publicservice/new-visa-exemption-and-visa-on-arrival-voa-to-thailand?cate=5d80865815e39c3354007650&menu=5d80876d15e39c3354007bb4"
+  ],
+  "effective_from": "2026-09-15"
+}

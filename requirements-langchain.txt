@@ -1,0 +1,10 @@
+faiss-cpu==1.16.1
+fastembed==0.10.0
+langchain-core==1.9.5
+langchain-google-genai==4.6.0
+langchain-text-splitters==1.2.0
+numpy==2.5.5
+pymupdf==1.28.2
+python-dotenv==1.2.4
+scikit-learn==1.10.0
+socksio==1.0.0

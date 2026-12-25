@@ -1,0 +1,92 @@
+{
+  "country": "singapore",
+  "checked": "2026-12-19",
+  "scope": "Tourism from India, ordinary Indian passports",
+  "notes": [
+    {
+      "topic": "route",
+      "body": "Indian passport holders need an entry visa for ordinary tourist visits. Immigration decides admission.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "application",
+      "body": "Use an authorised visa agent listed by the Singapore High Commission. Translate Hindi documents into English. Check the agent list for your location.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "documents",
+      "body": "New Delhi checklist: signed Form 14A, a qualifying passport and two recent colour photographs. Form V39A, a letter of introduction, may be requested individually.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "finance",
+      "body": "Have funds for the visit and a confirmed return or onward flight where applicable. The New Delhi guidance gives no fixed bank balance.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "student",
+      "body": "For student tourists, start with the ordinary tourist checklist. The cited guidance gives no separate student waiver. Ask the authorised agent about sponsorship evidence.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "fees",
+      "body": "New Delhi lists INR 2,100 per application, non-refundable. An authorised agent may charge INR 1,300 extra.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "processing",
+      "body": "Typically 3 to 5 working days, excluding submission day, weekends and public holidays. Some cases take longer.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "photo",
+      "body": "New Delhi asks for two colour photos taken within three months, 35 mm wide by 45 mm high, with a white background. ICA e-Services specifies 400 x 514 pixels for online uploads.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/",
+        "https://www.ica.gov.sg/photo-guidelines"
+      ]
+    },
+    {
+      "topic": "passport",
+      "body": "Have at least six months of passport validity on arrival.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "stay",
+      "body": "Immigration officers determine the permitted stay on arrival. Visa validity specifies when you may seek entry.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    },
+    {
+      "topic": "arrival",
+      "body": "Use the free SG Arrival Card service for trip details and health declaration within three days of arrival, before entering. A separate visa may still be required.",
+      "sources": [
+        "https://www.ica.gov.sg/about-ica/news-and-publications/public-advisories/visiting-singapore"
+      ]
+    },
+    {
+      "topic": "insurance",
+      "body": "The cited basic New Delhi checklist does not settle all insurance conditions. Ask your agent about your circumstances.",
+      "sources": [
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information/"
+      ]
+    }
+  ]
+}

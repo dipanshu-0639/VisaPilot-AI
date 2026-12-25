@@ -1,0 +1,7 @@
+**
+!backend/**/*.py
+!requirements-api.txt
+!requirements-langchain.txt
+!requirements.txt
+!deploy13b/ocr.generated.txt
+!deploy13b/db_image.py

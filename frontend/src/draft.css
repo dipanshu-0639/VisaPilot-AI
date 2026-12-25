@@ -1,0 +1,12 @@
+.vpDraft{margin-top:20px;border-top:1px solid #d9e7e4;padding-top:20px;overflow-wrap:anywhere}
+.vpTicket{display:flex;align-items:center;gap:14px;border:1px solid #c5e9df;background:linear-gradient(120deg,#e5f8ef,#eff8fc);border-radius:16px;padding:18px;color:#194e50;font-size:14px}
+.vpTicket strong{display:block;font-size:17px;color:#07343d;margin-bottom:4px}
+.vpDraft .vpFields{margin:16px 0}
+.vpDraft fieldset{min-width:0;border:0;padding:0}
+.vpDraft details{padding:14px 0;margin-bottom:14px;border-block:1px solid #e2eeed}
+.vpDraft summary{color:#00685d;cursor:pointer;font-weight:700}
+.vpDraft iframe{display:block;width:100%;height:clamp(350px,65vh,720px);margin-top:14px;border-radius:12px;border:1px solid #c9dcda}
+.vpDownload{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:18px 0 8px}
+.vpDownload .primary{margin-top:0;text-decoration:none}
+.vpDownload .link{display:inline-flex;align-items:center;gap:6px}
+.vpDraft small{display:block;line-height:1.5}

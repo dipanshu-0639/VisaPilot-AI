@@ -1,0 +1,29 @@
+.workspace .tabs{flex-wrap:wrap}
+.jpGuide{outline-offset:3px;scroll-margin-top:96px;margin-bottom:16px;--sea:#006e65;--wash:#eef8f6;--edge:#d6e7e4}
+.jpGuide:focus{outline:none}
+.jpGuide:focus-visible{outline:2px solid var(--sea)}
+.jpGuide progress{width:100%;height:8px;accent-color:#008b7b;margin:10px 0 16px}
+.jpHead,.jpCount,.jpChoices,.jpNav,.jpGuide h3,.jpGuide a{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.jpHead,.jpNav{justify-content:space-between;margin:18px 0 8px}
+.jpHead:first-child{margin:0}
+.jpHead span,.jpGuide a{color:var(--sea);font-weight:750;font-size:14px}
+.jpSteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-bottom:22px}
+.jpSteps button,.jpChoices button,.jpCount button{border:1px solid var(--edge);padding:10px 9px;border-radius:12px;font-size:13px}
+.jpSteps b{margin-right:5px}
+.jpSteps button:hover,.jpChoices button:hover,.jpCount button{background:var(--wash);color:var(--sea)}
+.jpSteps [aria-current=step],.jpChoices [aria-pressed=true]{background:#006e65;color:white;border-color:#006e65}
+.jpCount button{width:42px;font-size:18px}
+.jpCount output{min-width:28px;text-align:center;font-weight:800}
+.jpGuide p,.jpGuide fieldset{margin:14px 0;font-size:15px;line-height:1.6}
+.jpGuide legend,.jpGuide summary,.jpGuide h3{font-weight:800;margin:16px 0 9px}
+.jpGuide summary{cursor:pointer}
+.jpGuide .jpTick{display:flex;align-items:start;gap:12px;font-weight:550;padding:13px 0;border-bottom:1px solid var(--edge)}
+.jpTick input{flex:none;margin-top:2px}
+.jpQuote{display:grid;gap:6px;padding:18px;border-radius:14px;background:var(--wash);margin:16px 0}
+.jpQuote strong{font-size:20px;color:var(--sea)}
+.jpGuide small{font-size:13px;line-height:1.6;display:block}
+.jpNav{margin-bottom:28px}
+.jpNav button{min-height:46px}
+.jpGuide a:hover{text-decoration:underline}
+.night .jpGuide{--sea:#7ee3d5;--wash:#103842;--edge:#37616a}
+@media(max-width:690px){.jpSteps{grid-template-columns:1fr 1fr}.jpNav button{font-size:13px;padding:10px}.jpNav{flex-wrap:wrap}.jpHead{gap:12px}}

@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "JP",
+    "JPN",
+    "Japan"
+  ],
+  "nationality": "IND",
+  "purpose": "tourism",
+  "passport_type": "ordinary",
+  "checked": "2026-12-18",
+  "route": "Short-term tourist visa",
+  "months_from_entry": null,
+  "stay_options_days": [
+    90
+  ],
+  "checklist": [
+    "passport",
+    "application_form",
+    "photo",
+    "itinerary",
+    "travel_plan",
+    "financial_or_alternative_evidence"
+  ],
+  "review": [
+    "Confirm the local mission's checklist, passport validity and application channel. Check whether student evidence is accepted.",
+    "90 days is the short-stay category ceiling. Confirm the granted duration separately."
+  ],
+  "sources": [
+    "https://www.in.emb-japan.go.jp/itpr_en/Visa.html",
+    "https://www.mofa.go.jp/j_info/visit/visa/",
+    "https://www.bengaluru.in.emb-japan.go.jp/files/000316215.pdf"
+  ]
+}

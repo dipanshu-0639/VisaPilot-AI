@@ -1,0 +1,89 @@
+{
+  "country": "japan",
+  "checked": "2026-12-19",
+  "scope": "Tourism from India, ordinary Indian passports",
+  "notes": [
+    {
+      "topic": "route",
+      "body": "For a short tourist visit, check the visa procedure for your consular district. The Indian embassy directs routine applications through VFS.",
+      "sources": [
+        "https://www.in.emb-japan.go.jp/itpr_en/Visa.html",
+        "https://www.mofa.go.jp/j_info/visit/visa/"
+      ]
+    },
+    {
+      "topic": "application",
+      "body": "Apply through VFS in your jurisdiction. The embassy accepts applications starting three months before travel. Check centre-specific payment and submission arrangements.",
+      "sources": [
+        "https://www.in.emb-japan.go.jp/itpr_en/Visa.html",
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/index.html"
+      ]
+    },
+    {
+      "topic": "documents",
+      "body": "Delhi tourism without a guarantor: prepare the current passport, old passports if held, copies of first and last pages, signed form, recent photo, travel schedule, itinerary with hotel and contact details, and financial evidence. Include an explanation if needed. Use A4 copies.",
+      "sources": [
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/Tourism-Visa.pdf#page=1"
+      ]
+    },
+    {
+      "topic": "finance",
+      "body": "The Delhi checklist asks for the latest income tax return. If unavailable, supply six months of bank statements. The Delhi checklist does not specify a minimum bank balance. Confirm any amount with VFS for your case. See the separate student and dependent instructions.",
+      "sources": [
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/Tourism-Visa.pdf#page=1"
+      ]
+    },
+    {
+      "topic": "student",
+      "body": "Delhi tourism without a guarantor: for students or dependents, the checklist lists parental or spousal consent and that person's latest tax return, or that person's bank statements for the last six months if the tax return is unavailable. Confirm alternative evidence with VFS. This covers tourism only.",
+      "sources": [
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/Tourism-Visa.pdf#page=1"
+      ]
+    },
+    {
+      "topic": "fees",
+      "body": "For Indian nationals, the embassy lists INR 500 for single or multiple entry from 1 July 2026. VFS Delhi lists INR 800 service charge and optional INR 550 return courier. Confirm charges at your centre.",
+      "sources": [
+        "https://www.in.emb-japan.go.jp/itpr_en/Visa.html",
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/index.html"
+      ]
+    },
+    {
+      "topic": "processing",
+      "body": "VFS Delhi lists a minimum of five working days from submission to the embassy. Allow extra time for transfer and demand. The embassy warns that processing can vary and cannot be expedited to match a trip.",
+      "sources": [
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/index.html",
+        "https://www.in.emb-japan.go.jp/itpr_en/Visa.html"
+      ]
+    },
+    {
+      "topic": "photo",
+      "body": "Conflicting photo guidance: VFS Delhi lists 45 x 35 mm. The embassy photo page lists 45 x 45 mm. Both describe a white background and a photo taken within six months. Confirm your submission centre's format before printing.",
+      "sources": [
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/index.html",
+        "https://www.in.emb-japan.go.jp/photo.html"
+      ]
+    },
+    {
+      "topic": "passport",
+      "body": "VFS Delhi asks for a valid passport with more than two blank pages. This checklist gives no exact remaining validity buffer. Confirm with the centre before travel.",
+      "sources": [
+        "https://www.vfsglobal.com/one-pager/japan/india/delhi/pdf/Tourism-Visa.pdf#page=1"
+      ]
+    },
+    {
+      "topic": "stay",
+      "body": "The short-stay category covers up to 90 days. Check your individual permission. The maximum is not a promised stay.",
+      "sources": [
+        "https://www.mofa.go.jp/j_info/visit/visa/"
+      ]
+    },
+    {
+      "topic": "insurance",
+      "body": "Japan's foreign ministry strongly recommends international travel medical insurance. This advice alone does not establish a filing requirement.",
+      "sources": [
+        "https://www.mofa.go.jp/j_info/visit/visa/"
+      ]
+    }
+  ]
+}

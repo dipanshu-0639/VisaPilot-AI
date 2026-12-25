@@ -1,0 +1,572 @@
+.account .iAvatar {
+  background: #d7f2eb;
+  color: #00584f;
+  border-radius: 50%;
+  height: 37px;
+  width: 37px;
+  font-size: 13px;
+  padding: 0;
+}
+.iBell {
+  position: relative;
+}
+.iBell b {
+  position: absolute;
+  top: -2px;
+  right: -3px;
+  font-size: 10px;
+  min-width: 17px;
+  border-radius: 14px;
+  color: white;
+  background: #b44328;
+}
+.iForm {
+  display: grid;
+  gap: 19px;
+  margin-top: 22px;
+}
+.iEmail,
+.iBoard h1,
+.iAlert {
+  overflow-wrap: anywhere;
+}
+.iAlert {
+  display: grid;
+  position: relative;
+  text-align: left;
+  width: 100%;
+  gap: 4px;
+  margin-top: 15px;
+  padding: 14px 32px 14px 14px;
+  background: #eff8f6;
+  border-radius: 14px;
+}
+.iAlert span {
+  font-weight: 500;
+  font-size: 14px;
+}
+.iAlert svg {
+  position: absolute;
+  right: 12px;
+  top: 44%;
+}
+.iNote {
+  margin-top: 20px;
+}
+.iBoard {
+  --accent: #006d62;
+  --faint: #e1eae9;
+  --card: #fff;
+  --sub: #536976;
+  animation: iEnter 0.28s ease both;
+}
+.iBoard h2 {
+  font-size: 21px;
+}
+.iStats,
+.iColumns,
+.iTrips {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.iStats button,
+.iTrip {
+  background: var(--card);
+  border: 1px solid var(--faint);
+  border-radius: 19px;
+  box-shadow: 0 4px 15px #0b334007;
+  text-align: left;
+}
+.iStats button {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 20px;
+}
+.iStats button[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent) inset;
+}
+.iStats svg {
+  color: #007063;
+  background: #e0f5ec;
+  padding: 12px;
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 15px;
+}
+.iStats button:nth-child(2) svg {
+  background: #fff2db;
+  color: #945400;
+}
+.iStats button:nth-child(3) svg {
+  background: #e9eeff;
+  color: #4650ac;
+}
+.iStats button:nth-child(4) svg {
+  background: #ffe9e2;
+  color: #ac4627;
+}
+.iStats span {
+  font-size: 13px;
+  color: var(--sub);
+  font-weight: 650;
+}
+.iStats strong {
+  display: block;
+  color: var(--accent);
+  font-size: 27px;
+  line-height: 1.2;
+  margin-top: 5px;
+}
+.iSub,
+.iInside > div,
+.iPlan button,
+.iLinks button,
+.iAttention button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.iSub {
+  justify-content: space-between;
+  margin: 9px 0 20px;
+}
+.iSub button {
+  padding: 7px;
+  color: var(--accent);
+}
+.iColumns {
+  grid-template-columns: minmax(0, 2.2fr) minmax(300px, 1fr);
+  gap: 24px;
+}
+.iTrips {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 16px;
+}
+.iTrip {
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+.iTrip.iChosen {
+  border-color: var(--accent);
+}
+.iArt {
+  display: block;
+  height: 155px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #173c4c;
+  color: white;
+  text-align: left;
+}
+.iArt:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(20deg, #082937e8, transparent 75%);
+}
+.iArt:hover .land {
+  transform: scale(1.11);
+}
+.iArt strong,
+.iArt span {
+  position: absolute;
+  z-index: 1;
+  left: 19px;
+}
+.iArt strong {
+  font-size: 32px;
+  font-weight: 850;
+  bottom: 13px;
+  letter-spacing: -1px;
+}
+.iArt span {
+  top: 16px;
+  background: #0b303fcf;
+  border: 1px solid #ffffff5c;
+  padding: 4px 11px;
+  border-radius: 99px;
+  font-size: 12px;
+}
+.iInside {
+  padding: 18px 19px 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.iProgress,
+.iLinks {
+  justify-content: space-between;
+}
+.iProgress {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--sub);
+}
+.iProgress b,
+.iLinks button,
+.iAttention button {
+  color: var(--accent);
+}
+.iInside progress {
+  appearance: none;
+  display: block;
+  background: var(--faint);
+  width: 100%;
+  height: 8px;
+  border: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 9px 0;
+}
+.iInside progress::-webkit-progress-bar {
+  background: var(--faint);
+}
+.iInside progress::-webkit-progress-value {
+  background: #009780;
+}
+.iLinks {
+  margin-top: 16px;
+  border-top: 1px solid var(--faint);
+  padding-top: 5px;
+}
+.iLinks button {
+  padding: 8px 0;
+  font-size: 14px;
+}
+.iLinks button:last-child {
+  margin-left: auto;
+}
+.iPlan {
+  scroll-margin-top: 18px;
+}
+.iPlan button {
+  width: 100%;
+  text-align: left;
+  padding: 16px 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--faint);
+  gap: 12px;
+}
+.iPlan button svg {
+  color: var(--sub);
+}
+.iPlan button svg:last-child {
+  margin-left: auto;
+}
+.iPlan button:hover,
+.iPlan .iOK svg:first-child {
+  color: var(--accent);
+}
+.iPlan > small {
+  margin-top: 15px;
+}
+.iAttention {
+  margin-top: 18px;
+}
+.iAttention p {
+  margin: 11px 0;
+  padding-left: 11px;
+  border-left: 3px solid #e5a65a;
+  font-size: 14px;
+}
+.iAttention button {
+  margin-top: 17px;
+}
+.iEmpty {
+  margin: 15px 0;
+}
+.iEmpty > svg {
+  color: var(--accent);
+}
+.iEmpty h3 {
+  margin: 12px 0;
+  font-weight: 750;
+}
+.iEmpty .iArt {
+  border-radius: 14px;
+}
+.iStats button:hover,
+.iTrip:hover {
+  box-shadow: 0 9px 21px #0b394015;
+}
+@keyframes iEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+html.night {
+  color-scheme: dark;
+}
+.night body {
+  background: #091b24;
+  color: #e5f2f3;
+}
+.night .iBoard {
+  --card: #132d38;
+  --faint: #304952;
+  --sub: #b1c9d0;
+  --accent: #74e1cc;
+}
+.night
+  :is(
+    header,
+    .panel,
+    dialog,
+    .modalBody,
+    .log,
+    .secondary,
+    select,
+    input,
+    .trip,
+    .destinations button,
+    .routes11 button,
+    .follow11 button,
+    .vpThread article,
+    .vpQuestions button,
+    .messages article a,
+    .vModes button[aria-pressed="true"]
+  ) {
+  background: #132d38;
+  color: #e5f2f3;
+  border-color: #34515b;
+}
+.night
+  :is(
+    .muted,
+    small,
+    .navlinks button,
+    .tabs button,
+    .cross,
+    .account button,
+    .dial p,
+    .stat,
+    .prompts span,
+    .vCard span,
+    .task,
+    .check,
+    .file
+  ) {
+  color: #bdd1d6;
+}
+.night
+  :is(
+    .link,
+    .pick,
+    .navlinks .on,
+    .by11,
+    .vpThread article strong,
+    .vpHelp summary,
+    .vpDraft summary,
+    .vCard button,
+    .routes11 svg,
+    .vpScan svg,
+    .drop svg,
+    .drop u,
+    .vModes button
+  ) {
+  color: #83e5d2;
+}
+.night .navlinks .on {
+  border-color: #83e5d2;
+}
+.night
+  :is(
+    .drop,
+    .iAlert,
+    .tabs .active,
+    .tabs button:hover,
+    .messages,
+    .vpHelp section,
+    .vModes,
+    .vScores,
+    .vpTicket,
+    .vpPaper,
+    .account button:hover,
+    .cross:hover,
+    .routes11 button:hover,
+    .follow11 button:hover,
+    .vpQuestions button:hover,
+    .task:hover,
+    .vCard em,
+    .compass11,
+    .account .iAvatar,
+    .vModes button:hover
+  ) {
+  background: #1d414a;
+  color: #dffaf5;
+  border-color: #48656d;
+}
+.night :is(.vWarn em, .vChips span, .tag) {
+  color: #ffe1a4;
+  background: #593d1d;
+}
+.night
+  :is(
+    .vpDraft,
+    .file,
+    .vpEstimate,
+    .vpAdditional,
+    .vCard,
+    .vReport,
+    .stat,
+    .task,
+    .vpDraft details
+  ) {
+  border-color: #36535d;
+}
+.night [role="alert"] {
+  background: #4b262e;
+  color: #ffd0cf;
+}
+.night .dial strong {
+  color: #e4f8f6;
+}
+.night .messages article b {
+  color: #fff;
+}
+.night .vpThread,
+.night .vpDraft {
+  color: #ebf7fa;
+}
+.night .messages article a {
+  color: #99ecde;
+}
+@media (max-width: 1000px) {
+  .iStats {
+    gap: 10px;
+  }
+  .iStats button {
+    gap: 9px;
+    padding: 14px;
+  }
+  .iStats svg {
+    width: 35px;
+    height: 35px;
+    padding: 7px;
+  }
+  .iColumns {
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 14px;
+  }
+  .iTrips {
+    gap: 12px;
+  }
+  .iInside {
+    padding: 14px;
+  }
+  .iArt strong {
+    font-size: 26px;
+  }
+}
+@media (max-width: 900px) {
+  .iColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  header nav.container11 {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 12px;
+    gap: 4px;
+  }
+  header .navlinks {
+    order: 3;
+    width: 100%;
+    height: 49px;
+    justify-content: center;
+    gap: 24px;
+  }
+  .iStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 580px) {
+  .iTrips {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .iStats button {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 13px;
+  }
+  .iStats strong {
+    font-size: 23px;
+  }
+  .iStats span {
+    font-size: 12px;
+  }
+  .iStats svg {
+    width: 31px;
+    height: 31px;
+  }
+  .iBoard .heading {
+    flex-wrap: wrap;
+  }
+  .iBoard .heading h1 {
+    font-size: 26px;
+  }
+  .iBoard .heading > div {
+    min-width: 0;
+  }
+  .iBoard h2 {
+    font-size: 19px;
+  }
+  header .navlinks {
+    justify-content: space-between;
+    gap: 2px;
+  }
+  header .navlinks button {
+    gap: 4px;
+    font-size: 12px;
+  }
+  header .account {
+    gap: 1px;
+  }
+  header .brand {
+    font-size: 19px;
+    gap: 6px;
+  }
+  header .brand span {
+    width: 31px;
+    height: 31px;
+  }
+  header .account button {
+    padding: 6px;
+  }
+  header .account .iAvatar {
+    width: 31px;
+    height: 31px;
+    font-size: 12px;
+  }
+  .iArt {
+    height: 140px;
+  }
+}
+@media (max-width: 370px) {
+  header .navlinks button svg {
+    display: none;
+  }
+  header .account svg {
+    width: 16px;
+  }
+  header .brand {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

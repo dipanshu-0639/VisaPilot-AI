@@ -1,0 +1,33 @@
+.vCheck .row,.vButtons,.vChips,.vModes{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.vModes{margin:18px 0 9px;padding:4px;background:#eef4f4;border-radius:15px;width:fit-content;gap:2px}
+.vModes button{font-size:14px;color:#50646a;border-radius:12px;padding:9px 13px}
+.vModes button[aria-pressed=true]{background:white;color:#006c60;box-shadow:0 2px 6px #12403814}
+.vGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px;margin:18px 0 10px}
+.vCheck .drop{margin:0;gap:6px;padding:18px 8px;text-align:center}
+.vAll{grid-column:1/-1}
+.vFile,.vCard button,.vReport .link{display:flex;align-items:center;gap:9px}
+.vFile{justify-content:space-between;font-size:13px;margin:7px 0;overflow-wrap:anywhere}
+.vButtons{margin-top:18px}
+.vButtons .link{font-size:13px}
+.vReport{scroll-margin:24px;border-top:1px solid #d9e4e2;margin-top:24px;padding-top:20px}
+.vReport h3{font-size:18px;font-weight:800}
+.vReport>h3{margin-top:22px}
+.vReport .row strong{color:#007265;font-size:22px}
+.vScores{padding:14px;background:#f2f8f7;border-radius:15px;margin:18px 0}
+.vScores>div{display:grid;align-items:center;grid-template-columns:1.5fr 1fr 80px;gap:10px;font-size:13px;padding:5px 0}
+.vScores span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.vScores progress{border:0;width:100%;height:7px;border-radius:10px;overflow:hidden;background:#dae8e6;accent-color:#008875}
+.vScores progress::-webkit-progress-bar{background:#dae8e6}
+.vScores progress::-webkit-progress-value{background:#008875}
+.vCard{border:1px solid #dce7e6;border-radius:14px;margin:9px 0;padding:13px}
+.vCard button{width:100%;text-align:left;font-size:14px;color:#007165}
+.vCard button:disabled{cursor:default;opacity:1}
+.vCard span{flex:1;min-width:0;overflow-wrap:anywhere;color:#13323f}
+.vCard small{display:block;font-weight:400}
+.vCard em,.vChips span{background:#e2f6f0;border-radius:20px;font-size:12px;font-style:normal;padding:5px 9px}
+.vWarn button,.vWarn em,.vChips span{color:#89520c}
+.vWarn em,.vChips span{background:#fff2d8}
+.vSkip em{background:#eff3f5;color:#506170}
+.vReport ul{list-style:disc;margin:10px 0 10px 20px;font-size:14px;line-height:1.6}
+.vChips{margin-top:10px;gap:6px}
+@media(max-width:520px){.vModes button{font-size:12px;padding:8px}.vCard{padding:10px}.vScores>div{font-size:12px;gap:5px;grid-template-columns:1.6fr 1fr 65px}.vReport{overflow-wrap:anywhere}}

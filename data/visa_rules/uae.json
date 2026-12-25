@@ -1,0 +1,34 @@
+{
+  "aliases": [
+    "AE",
+    "ARE",
+    "UAE",
+    "United_Arab_Emirates",
+    "Dubai"
+  ],
+  "nationality": "IND",
+  "purpose": "tourism",
+  "passport_type": "ordinary",
+  "checked": "2026-12-18",
+  "route": "Dubai sponsored single-entry tourist visa",
+  "months_from_entry": 6,
+  "stay_options_days": [
+    30,
+    60
+  ],
+  "checklist": [
+    "passport",
+    "passport_copy",
+    "photo",
+    "health_insurance",
+    "travel_ticket"
+  ],
+  "review": [
+    "Confirm the licensed tourism sponsor and issued duration. Check ICP separately if holding another country's visa or residence permit. Special routes are not assessed."
+  ],
+  "sources": [
+    "https://gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8",
+    "https://icp.gov.ae/en/faq/",
+    "https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404"
+  ]
+}

@@ -1,0 +1,22 @@
+.maincol .tabs {flex-wrap:wrap}
+.vpScan h2,.vpScan .link,.vpScan>small,.vpScan .vpFlags {display:flex;align-items:center;gap:8px}
+.vpScan svg{flex-shrink:0;color:#007668}
+.vpScan .primary svg{color:white}
+.vpScan>small{margin-top:20px;align-items:flex-start}
+.vpScan .drop{min-height:186px;text-align:center;gap:9px}
+.vpScan .primary,.vpScan h3,.vpScan [role=status]{margin-top:18px}
+.vpScan h3{font-weight:800;font-size:19px}
+.vpFrame{position:relative;margin-top:16px}
+.vpPaper{overflow:auto;max-height:355px;background:#edf5f4;border-radius:16px}
+.vpPaper img{width:100%;height:300px;object-fit:contain}
+.vpPaper img.large{width:190%;max-width:none;height:auto}
+.vpFrame .secondary{position:absolute;right:16px;bottom:16px;background:white;padding:10px}
+.vpScan .vpFlags{flex-wrap:wrap;margin:15px 0}
+.vpFlags span{color:#00685d;background:#e0f6ef;font-size:12px;font-weight:700;padding:6px 10px;border-radius:14px}
+.vpFlags span.warn{background:#fff2da;color:#824800}
+.vpFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.vpFields label{font-size:14px;font-weight:700;min-width:0}
+.vpFields input{display:block;width:100%;margin-top:6px;font-weight:500;min-width:0}
+.vpScan progress{width:100%;display:block;accent-color:#007668;margin:8px 0}
+.vpScan [role=status] svg{display:inline}
+@media(max-width:580px){.vpFields{grid-template-columns:1fr}.maincol .tabs button{font-size:12px;padding:8px}.vpPaper img{height:210px}.vpScan .row{flex-wrap:wrap}}

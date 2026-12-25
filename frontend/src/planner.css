@@ -1,0 +1,198 @@
+.jp {
+  --jl: #dce6e4;
+  --jb: white;
+  --jt: #09766a;
+  --jm: #f1f8f6;
+  padding-bottom: 48px;
+}
+.night .jp {
+  --jl: #315058;
+  --jb: #122d36;
+  --jt: #83e1cf;
+  --jm: #193842;
+}
+.jp .jt,
+.jactions,
+.jp h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.jp h2,
+.jactions {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.jp > .jt {
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+.jp select,
+.jp input:not([type="checkbox"]),
+.jp textarea {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  font-weight: 500;
+  color: inherit;
+  background: var(--jb);
+  border: 1px solid var(--jl);
+  border-radius: 12px;
+  padding: 12px;
+  display: block;
+  margin-top: 7px;
+}
+.jp > .jt select {
+  max-width: 330px;
+}
+.jg {
+  display: grid;
+  grid-template-columns: minmax(300px, 34%) minmax(0, 1fr);
+  gap: 22px;
+}
+.jg > * {
+  min-width: 0;
+}
+.jp article {
+  padding: 24px;
+  background: var(--jb);
+  border: 1px solid var(--jl);
+  border-radius: 22px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+.jhero {
+  margin: -24px -24px 20px;
+  height: 165px;
+  position: relative;
+  color: white;
+}
+.jhero svg,
+.jhero div {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.jhero div {
+  padding: 70px 24px 0;
+  background: linear-gradient(0deg, #032838f5, transparent);
+}
+.jhero strong {
+  font-size: 32px;
+}
+.jp label,
+.jp small,
+.jp h3 {
+  display: block;
+  margin-top: 16px;
+  font-weight: 700;
+}
+.jp small {
+  margin: 10px 0;
+  opacity: 0.82;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.jp form .primary,
+.jp form .jt label {
+  width: 100%;
+  min-width: 0;
+}
+.jp input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  vertical-align: middle;
+  accent-color: var(--jt);
+}
+.jdays {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+  gap: 6px;
+  margin: 16px 0;
+}
+.jdays button,
+.jempty {
+  border-radius: 12px;
+  background: var(--jm);
+  color: var(--jt);
+  padding: 12px 2px;
+  font-weight: 700;
+  font-size: 13px;
+}
+.jdays button[aria-pressed="true"] {
+  background: #007469;
+  color: white;
+}
+.jempty {
+  text-align: center;
+  padding: 60px 24px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.jempty svg,
+.jslot svg {
+  display: inline;
+  vertical-align: middle;
+  color: var(--jt);
+}
+.jp .jslot {
+  text-transform: capitalize;
+}
+.jp textarea {
+  text-transform: none;
+  resize: vertical;
+  min-height: 66px;
+}
+.jbar {
+  display: flex;
+  height: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+.jp [role="status"] {
+  color: var(--jt);
+  margin-bottom: 12px;
+}
+@media (max-width: 800px) {
+  .jg {
+    grid-template-columns: 100%;
+  }
+  .jp article {
+    padding: 17px;
+  }
+  .jp .jt {
+    flex-wrap: wrap;
+  }
+  .jp form .jt {
+    flex-wrap: nowrap;
+  }
+  .jhero {
+    margin: -17px -17px 16px;
+  }
+}
+@media (max-width: 490px) {
+  header .navlinks button svg {
+    display: none;
+  }
+  header .navlinks button {
+    font-size: 11px;
+    padding-inline: 1px;
+  }
+}
+.night .jp .jdays button[aria-pressed="false"],
+.night .jp article p[role="status"],
+.night .jp .jactions button.secondary {
+  background: #203e48;
+  color: #a3f5e3;
+}
+.night .jp .jdays button[aria-pressed="true"] {
+  background: #75e1cb;
+  color: #092a33;
+}
+.jp article p[role="status"]:empty {
+  display: none;
+}

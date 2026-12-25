@@ -1,0 +1,27 @@
+{
+  "aliases": [
+    "SG",
+    "SGP",
+    "Singapore"
+  ],
+  "nationality": "IND",
+  "purpose": "tourism",
+  "passport_type": "ordinary",
+  "checked": "2026-12-18",
+  "route": "Tourist entry visa, New Delhi application checklist",
+  "months_from_entry": 6,
+  "stay_options_days": [],
+  "checklist": [
+    "passport",
+    "signed_form_14a",
+    "two_recent_colour_photos"
+  ],
+  "review": [
+    "Check whether a letter of introduction is requested. Use photos taken within three months. Check SG Arrival Card requirements before travel.",
+    "The e-Pass sets the actual stay. Visa validity cannot determine it."
+  ],
+  "sources": [
+    "https://new-delhi.mfa.gov.sg/consular-services/visa-information/",
+    "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/short-term-visit-pass"
+  ]
+}
