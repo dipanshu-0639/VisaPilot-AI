@@ -116,3 +116,5 @@ coverage/
 /deploy13b/passport_ocr_lite.py
 /deploy13b/ocr.generated.txt
 
+
+.venv-dvc/

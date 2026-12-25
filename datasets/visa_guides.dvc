@@ -1,0 +1,6 @@
+outs:
+- md5: aa2baebd253d831611f2e683ceb5b48b.dir
+  size: 16345
+  nfiles: 4
+  hash: md5
+  path: visa_guides

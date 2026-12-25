@@ -1,0 +1,5 @@
+[core]
+    remote = s3storage
+['remote "s3storage"']
+    url = s3://visapilot-ai-dvc-dipanshu-0639/dvc
+    region = ap-south-1
