@@ -46,6 +46,12 @@ def identify_label(text):
 
     normalized = normalize_text(text)
 
+    # A merged "Surname / Given Name(s)" line ends at the given-name label.
+    if re.search(r"\bgiven\s*names?\b", normalized):
+        return "given_name"
+    if re.fullmatch(r"sur name", normalized):
+        return "surname"
+
     aliases = {
         "sumame": "surname",
         "surame": "surname",
@@ -205,6 +211,9 @@ def parse_passport(ocr_results):
 
     # Extract passport fields
     pending_fields = []
+    name_labels = set()
+    given_headers = []
+    given_from_exact_label = False
     address_lines = []
     collecting_address = False
 
@@ -214,6 +223,15 @@ def parse_passport(ocr_results):
         upper = text.upper().strip()
 
         if field:
+
+            # Never let an empty name take the next labelled field's value.
+            # Keep the independent queue for paired dates and gender.
+            pending_fields[:] = [key for key in pending_fields
+                                 if key not in ("surname", "given_name")]
+            if field in ("surname", "given_name"):
+                name_labels.add(field)
+                if field == "given_name":
+                    given_headers.append(normalize_text(text))
 
             # Stop address collection at the next label
             collecting_address = False
@@ -238,6 +256,17 @@ def parse_passport(ocr_results):
                 pending_fields.append(field)
 
             continue
+
+        # Unmapped headers and short metadata are also name boundaries.
+        if (upper in {"IND", "INDIAN", "M", "F", "X", "P"}
+                or normalize_text(text) in {"nationality", "passport no",
+                                            "passport number", "country code", "type"}
+                or "<" in upper or ">" in upper):
+            pending_fields[:] = [key for key in pending_fields
+                                 if key not in ("surname", "given_name")]
+            if normalize_text(text) in {"nationality", "passport no",
+                                         "passport number", "country code", "type"}:
+                continue
 
         # Skip MRZ lines
         if len(upper) >= 30 and "<" in upper:
@@ -272,6 +301,10 @@ def parse_passport(ocr_results):
                 else:
 
                     passport[pending] = upper
+                if pending == "given_name":
+                    given_from_exact_label = given_headers[-1] in {
+                        "given name", "given names", "given name s"
+                    }
 
                 pending_fields.remove(pending)
 
@@ -283,6 +316,13 @@ def parse_passport(ocr_results):
         passport["address"] = ", ".join(
             address_lines
         )
+
+    # Record the printed values before MRZ fallback can fill a missing name.
+    printed_given = passport.get("given_name")
+    printed_surname = passport.get("surname")
+    # An absent surname label is inconclusive. Require a printed
+    # given name from one explicit label plus independent MRZ agreement below.
+    single_name_supported = given_from_exact_label and len(given_headers) == 1
 
     # Parse machine-readable zone
     mrz = parse_mrz(ocr_results)
@@ -309,6 +349,12 @@ def parse_passport(ocr_results):
 
             mrz_value = mrz.get(field)
             visual_value = passport.get(field)
+
+            # The MRZ check digits do not cover the name line. A single
+            # printed name can be encoded in the MRZ surname position.
+            if field == "surname" and not visual_value and mrz_value and name_labels:
+                conflicts.append("surname")
+                continue
 
             if (
                 visual_value
@@ -341,6 +387,10 @@ def parse_passport(ocr_results):
         "date_of_expiry"
     ]
 
+    given_only = bool(passport["given_name"] and not passport["surname"])
+    if given_only:
+        required_fields.remove("surname")
+
     missing_fields = [
         field
         for field in required_fields
@@ -354,6 +404,12 @@ def parse_passport(ocr_results):
     # Determine whether manual review is required
     passport["requires_manual_review"] = (
         bool(missing_fields)
+        or (given_only and not (
+            single_name_supported and printed_given and not printed_surname
+            and mrz.get("mrz_valid") is True
+            and mrz.get("surname") == ""
+            and mrz.get("given_name") == printed_given
+        ))
         or bool(conflicts)
         or passport["mrz_valid"] is not True
     )
